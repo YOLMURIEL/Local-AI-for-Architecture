@@ -52,6 +52,8 @@ Please consult the upstream repository for its code, model, dataset and licensin
 
 The polygon counts describe the model output; they are not a ground-truth count of architectural elements and do not demonstrate detection accuracy.
 
+The numerical summary is available as [experiment-1403-summary.csv](results/experiment-1403-summary.csv). It is an aggregated summary transcribed from the recorded run, **not the original raw CodeCarbon output file**.
+
 ## Preliminary energy measurement
 
 Energy was tracked with [CodeCarbon](https://codecarbon.io/) while 20 HTTP requests were sent to the locally running inference server.
@@ -62,11 +64,12 @@ The reported combined value is therefore a preliminary, machine- and run-specifi
 
 ## Reproducibility
 
-The repository will document the environment, installation, execution and measurement procedure, together with the experiment's limitations. See:
+The repository documents the environment, installation, execution and measurement procedure, together with the experiment's limitations. See:
 - [Model and dataset](docs/model-and-dataset.md)
 - [Windows installation](docs/installation-windows.md)
 - [Experiment 1403](docs/experiment-1403.md)
 - [Methodology and limitations](docs/methodology-and-limitations.md)
+- [Measurement script](scripts/measure_inference.py)
 
 ## Limitations and next steps
 
