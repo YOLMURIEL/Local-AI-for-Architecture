@@ -4,8 +4,6 @@
 
 This repository documents a practical experiment with [Floorplan-to-3D](https://github.com/Yytsi/floorplan-to-3d), an existing open-source project for processing architectural floor plans. The aim is to record the deployment process, local CPU execution, output and a preliminary energy measurement.
 
-> **Scope and attribution:** This is a study of an existing model and codebase. It does not claim authorship, training or development of the original model. No new model is trained in this experiment.
-
 ## Why this study?
 
 Architecture increasingly uses AI services that rely on remote infrastructure. For some well-defined tasks, a specialised model may be sufficient and may be run locally. This experiment explores that possibility in a transparent, reproducible way.
