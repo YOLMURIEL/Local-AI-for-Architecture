@@ -32,14 +32,14 @@ These numbers count polygons in the model output. They are not verified ground-t
 
 | Measurement | Result |
 |---|---:|
-| 20 requests, total elapsed time | 16.53 seconds |
-| Mean elapsed time per request | 0.83 seconds |
+| 20 requests, total elapsed time | 16.535131 seconds |
+| Mean elapsed time per request | 0.82675655 seconds |
 
 Elapsed time was measured around the sequence of HTTP requests from a Python client. It therefore includes request/response overhead and is not a pure measurement of neural-network execution time.
 
 ## Energy record
 
-CodeCarbon reported the following for the measured interval:
+CodeCarbon 3.3.3 reported the following for the measured interval:
 
 | Metric | Result |
 |---|---:|
@@ -47,6 +47,8 @@ CodeCarbon reported the following for the measured interval:
 | RAM energy estimate | 0.000046 kWh |
 | Combined reported energy | 0.000169 kWh |
 | Combined reported energy divided by 20 requests | 0.00845 Wh/request |
+
+A machine-readable aggregated summary is available in [experiment-1403-summary.csv](../results/experiment-1403-summary.csv). This is a summary of the recorded values, not the original raw CodeCarbon CSV.
 
 See [methodology and limitations](methodology-and-limitations.md) before interpreting these values.
 
