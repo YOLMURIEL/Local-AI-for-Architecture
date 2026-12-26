@@ -23,12 +23,12 @@ The upstream project is [Yytsi/floorplan-to-3d](https://github.com/Yytsi/floorpl
 
 The tested workflow accepts an SVG in the format expected by the project and returns polygon data for classes including walls, doors and windows. It should not be interpreted as a complete BIM model, a general-purpose image-to-3D system or a validated semantic understanding of a building.
 
-Please consult the upstream repository for its code, model, dataset and licensing terms. This repository does not redistribute upstream source code, model weights or dataset files.
+Please consult the upstream repository for its code, model, dataset and licensing terms. 
 
 ## Experiment snapshot
 
 **Test case:** CubiCasa5K sample 1403  
-**Date:** 24 December 2026  
+**Date:**  December 2026  
 **Execution:** Windows, CPU only (no GPU)  
 **Input:** `model.svg`  
 **Output:** JSON containing canvas information and polygons
